@@ -1,5 +1,4 @@
-//const answers = ['cabana', 'banter', 'stamina', 'porche', 'napkins'];
-const answers = ['', '', '', '', ''];
+const answers = ['cabana', 'banter', 'stamina', 'porche', 'napkins'];
 
 document.querySelectorAll('.input-row').forEach((row, index) => {
     const input = row.querySelector('.check-input');
@@ -64,4 +63,5 @@ text.split('').forEach((char, i) => {
   span.classList.add('title-letter');
   span.style.animationDelay = `${i * 0.1}s`; // stagger
   title.appendChild(span);
+
 });
