@@ -1,0 +1,119 @@
+/* MAIN SIZING */
+body {
+  margin: 0;
+  background-color: #323232;
+  font-family: "Lucida Console", "Courier New", monospace;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-areas:
+    "header"
+    "main";
+  grid-template-rows: auto 2fr;
+  gap: 10px;
+  height: 100vh;
+  padding: 10px;
+}
+
+.header-holder {
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  margin-bottom: 20px;
+  margin-top: 5px;
+}
+
+header {
+  grid-area: header;
+  /* Remove background-color or keep as fallback */
+  background-color: #212121;
+  
+  /* Add GIF background */
+  background-image: url('../res/snow.gif');
+  background-size: cover;        /* make it cover the header area */
+  background-repeat: no-repeat;  /* don’t repeat the GIF */
+  background-position: center;   /* center the GIF */
+  
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  -webkit-text-stroke: 1px black;
+}
+
+main {
+  grid-area: main;
+  background-color: #ddd;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+
+/* STYLING */
+.logo {
+    width: 80px;
+    height: 80px;
+    padding-right: 20px;
+}
+
+button {
+  width: 70px;
+  height: 28px;
+  font-family: "Lucida Console", "Courier New", monospace;
+}
+
+input[type="text"] {
+    width: 200px;
+    min-height: 24px;
+    font-size: 14px;
+    font-family: "Lucida Console", "Courier New", monospace;
+    margin-right: 3px;
+    padding: 0px;
+    text-align: center;
+}
+
+.correct {
+  background-color: #d4edda; /* light green */
+  border-color: #28a745;     /* green border */
+  color: #155724;            /* dark green text */
+}
+
+.wrong {
+  background-color: #f8d7da; /* light red */
+  border-color: #dc3545;     /* red border */
+  color: #721c24;            /* dark red text */
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes gradientShift {
+  0% { background-position: 50% 0%; }
+  50% { background-position: 50% 100%; }
+  100% { background-position: 50% 0%; }
+}
+
+.title-letter {
+  display: inline-block;
+  animation: bounce 1.2s ease infinite;
+  
+  /* Vertical gradient text */
+  background: linear-gradient(to bottom, #e31e42, #25cf25);
+  background-size: 100% 200%; /* double the height for smooth vertical shift */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  
+  /* Apply both animations */
+  animation: bounce 1.2s ease infinite, gradientShift 5s ease infinite;
+}
